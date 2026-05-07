@@ -19,5 +19,6 @@ wheels/
 # PyInstaller
 *.spec
 
-# Screenshots (generated at runtime, keep the directory)
+# Screenshots and Assets (generated at runtime)
 screenshots/*.png
+assets/notepad_template.png
